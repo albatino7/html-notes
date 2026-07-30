@@ -37,7 +37,7 @@
     <hr />
     <hr />
     <h1><center>Forms</center></h1>
-    <form action="">
+    <form action="" style="border: 2px solid red">
       <label for="firstname"
         >firstname
         <input
@@ -74,13 +74,43 @@
         />
       </label>
       <br />
-
+      <span>Choose Your Gender</span>
       <label for="gender">
         male :
         <input type="radio" name="gender" id="gender" />
-        female :
-        <input type="radio" name="gender" id="gender" />
       </label>
+      <label for="female">
+        female
+        <input type="radio" name="gender" id="female" />
+      </label>
+      <br />
+      <span>select your Subject :</span>
+      <select name="subject" id="subject">
+        <option value="enlish">english</option>
+        <option value="math">math</option>
+        <option value="hindi">Hindi</option>
+        <option value="sanskrit">Sanskrit</option>
+      </select>
+
+      <br />
+
+      <label for="football">
+        <span>Choose any Two :</span>
+        football
+        <input type="checkbox" name="hobby" id="football" value="football" />
+      </label>
+
+      <label for="hocky">
+        hocky
+        <input type="checkbox" name="hobby" id="hocky" value="hocky" />
+      </label>
+
+      <label for="badminton">
+        badminton
+        <input type="checkbox" name="hobby" id="badminton" value="badminton" />
+      </label>
+      <br />
+      <button type="submit">Submit</button>
     </form>
   </body>
 </html>
